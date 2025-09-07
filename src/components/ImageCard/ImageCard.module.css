@@ -1,0 +1,40 @@
+.image-container {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2);
+  transition: transform 200ms ease;
+}
+
+.image-container:focus-within {
+  box-shadow: var(--shadow), var(--ring);
+}
+
+.image-container img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.image {
+  display: block;
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  transform: scale(1);
+  transition: transform 200ms ease;
+}
+
+.image:hover,
+.image:focus {
+  cursor: pointer;
+  transform: scale(1.03);
+}
